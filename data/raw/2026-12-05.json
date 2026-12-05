@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Pull request Overview updates for comments and reviews - GitHub Changelog",
+    "source": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
+    "landing_url": "https://github.blog/changelog/",
+    "priority": 2,
+    "publish_date": "2026-12-04T00:30:02+00:00",
+    "author": null,
+    "excerpt": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page.",
+    "body_excerpt": "Pull request Overview updates for comments and reviews - GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to changelog Improvement December 3, 2026 â¢ 2 minutes read Pull request Overview updates for comments and reviews ð Update your branch and manage the merge queue ð Update your branch and manage the merge queue ð¬ Catch up on comments and reviews ð§ Fixes and restored behavior â¨ Try the new Overview page and give feedback You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page . ð Update your branch and manage the merge queue Update an out-of-date branch from the pull request header. Click the Queued badge at the top left, then select Remove from queue . ð¬ Catch up on comments and reviews Preview comment replies and mentions by hovering over the comments section in the pull request readiness summary. Colored borders make approvals and change requests easier to spot. ð§ Fixes and restored behavior Review readiness and merge confirmation The readiness summary shows review requests for your teams and tells you when merge permissions are the only blocker. After you switch merge methods, the confirmation dialog shows the selected method's default commit message. Reviewers, assignees, and authors Opening a link to a review reply takes you straight to the expanded thread. Post comments with Ctrl + Enter on Windows and Linux or Cmd + Enter on macOS. Submitted reviews show replies to existing comment threads alongside new inline comments from the same review. The Activity Â side panel shows when Copilot and other automated reviewers leave comments or approve changes. See who's involved and manage collaboration Hover over a requested team in Reviewers to preview the team details. Author badges in the pull request description ",
+    "keyword_hits": 2,
+    "youtube_url": null,
+    "youtube_video_id": null
+  }
+]
