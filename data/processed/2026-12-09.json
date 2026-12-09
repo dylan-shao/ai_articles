@@ -1,0 +1,81 @@
+{
+  "full_digest_worthy": false,
+  "executive_summary_zh": [
+    "今日候选内容信号较弱，仅有一条偏增量式的 GitHub Secret Scanning 更新。",
+    "该更新对安全平台团队有一定操作价值，但与 AI 编码代理、评测、MCP、仓库理解或组织级 AI 编码采用的核心主题相关性有限。"
+  ],
+  "executive_summary_en": [
+    "Today’s candidate set is weak, with only one incremental GitHub Secret Scanning update standing out at all.",
+    "It has some operational value for security/platform teams, but it is only loosely related to core themes like AI coding agents, evals, MCP, repo understanding, or organizational AI coding adoption."
+  ],
+  "items": [
+    {
+      "title": "New Lightfield detector, fewer Google false positives - GitHub Changelog",
+      "source": "GitHub Changelog",
+      "author": "",
+      "publish_date": "2026-12-08",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+      "summary_zh": "GitHub 更新了 Secret Scanning：新增对 Lightfield API key 的检测，并对 Google 相关 detector 增加额外误报过滤，尤其排除 Google Cloud SDK tooling 中公开但非敏感的 API key 模式。",
+      "summary_en": "GitHub updated Secret Scanning with a new detector for Lightfield API keys and added extra false-positive filtering for Google-related detectors, specifically excluding non-secret API key patterns published in Google Cloud SDK tooling.",
+      "why_it_matters_zh": "对平台与安全工程团队而言，这类 detector 覆盖扩展和误报下降会直接影响告警质量、开发者信任度以及自动化治理成本。虽然不是 AI 编码主题的核心进展，但它与代码生成时代的仓库卫生、凭据泄漏治理和开发流集成密切相关。",
+      "why_it_matters_en": "For platform and security engineering teams, detector coverage and false-positive reduction directly affect alert quality, developer trust, and automation cost. While not a core AI-coding development, it is relevant to repo hygiene, credential leak handling, and developer workflow integration in an era of generated code.",
+      "key_takeaways_zh": [
+        "新增 Lightfield secrets 检测，扩大了 partner/user secret 覆盖面。",
+        "Google detector 通过排除 Cloud SDK tooling 中的非敏感 key 模式来降低误报，有助于减少告警疲劳。"
+      ],
+      "key_takeaways_en": [
+        "A new Lightfield secret detector expands partner/user secret coverage.",
+        "The Google detector now filters out non-sensitive key patterns from Cloud SDK tooling, helping reduce alert fatigue."
+      ],
+      "tags": [
+        "secret-scanning",
+        "application-security",
+        "developer-tooling",
+        "repo-hygiene"
+      ],
+      "signal_score": 4,
+      "novelty_score": 3,
+      "actionability_score": 6
+    }
+  ],
+  "top_items": [
+    "New Lightfield detector, fewer Google false positives - GitHub Changelog"
+  ],
+  "new_terms_zh": [
+    "Lightfield detector",
+    "secret scanning partnership program"
+  ],
+  "new_terms_en": [
+    "Lightfield detector",
+    "secret scanning partnership program"
+  ],
+  "themes_zh": [
+    "代码仓库凭据治理",
+    "降低安全告警误报",
+    "开发者工作流中的安全自动化"
+  ],
+  "themes_en": [
+    "Repository credential hygiene",
+    "Security false-positive reduction",
+    "Security automation in developer workflows"
+  ],
+  "implications_zh": [
+    "如果你的组织依赖 GitHub Secret Scanning，值得检查误报基线是否因 Google detector 改进而下降，并相应调整 triage 规则。",
+    "在 AI 辅助编码普及后，自动生成代码与配置更容易引入凭据暴露风险，secret scanning 的精度提升会变得更重要。"
+  ],
+  "implications_en": [
+    "If your organization relies on GitHub Secret Scanning, it is worth checking whether the Google detector improvements reduce your false-positive baseline and adjusting triage rules accordingly.",
+    "As AI-assisted coding increases the volume of generated code and config, improvements in secret-scanning precision become more important for controlling credential exposure risk."
+  ],
+  "reading_order": [
+    "New Lightfield detector, fewer Google false positives - GitHub Changelog"
+  ],
+  "what_to_ignore_zh": [
+    "不要把这条更新误判为 AI 编码或代理能力的核心进展；它更像是安全工具链的常规增强。",
+    "无需过度关注新增单一 provider detector 本身，真正值得跟踪的是误报率变化与团队响应流程改善。"
+  ],
+  "what_to_ignore_en": [
+    "Do not treat this as a core advance in AI coding or agent capabilities; it is primarily a routine security-tooling enhancement.",
+    "Do not over-index on the single new provider detector itself; the more important signal is the impact on false-positive rates and response workflows."
+  ]
+}

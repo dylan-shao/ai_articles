@@ -1,0 +1,16 @@
+[
+  {
+    "title": "New Lightfield detector, fewer Google false positives - GitHub Changelog",
+    "source": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+    "landing_url": "https://github.blog/changelog/",
+    "priority": 2,
+    "publish_date": "2026-12-08T19:32:08+00:00",
+    "author": null,
+    "excerpt": "This update expands secret scanning's detection coverage:",
+    "body_excerpt": "New Lightfield detector, fewer Google false positives - GitHub Changelog Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new Open menu Close menu Changelog Docs Customer stories See what's new Try GitHub Copilot app Back to changelog Improvement December 8, 2026 â¢ 1 minute read New Lightfield detector, fewer Google false positives Detectors added Detectors added False positives reduced Learn more This update expands secret scanning's detection coverage: New detector: Lightfield secrets are now detected. Fewer false positives: Google detectors include additional false-positive filtering. Detectors added Secret scanning now automatically detects the following new secret type in your repositories. Provider Secret type Lightfield lightfield_api_key Partner secrets are automatically reported to the secret issuer when found in public repositories through the secret scanning partnership program . User secrets generate secret scanning alerts when found in public or private repositories. False positives reduced The following detector improvements reduce false-positive matches for supported secrets. Provider Secret type Improvement Google google_api_key Exclude non-secret API keys published in Google Cloud SDK tooling. These updates are free for public repositories and available for organization-owned private and internal repositories with GitHub Secret Protection. Learn more Learn more about secret scanning and see the full list of supported secrets in our documentation. Detectors added False positives reduced Learn more Application Security Share Copied Share Copied Back to changelog Related Posts DEC.8 Improvement Manage custom pattern dry runs via REST API Application Security DEC.8 Release Secret scanning for GitHub Actions workflow logs is generally available Application Security DEC.4 Improvement New GitHub Apps and OAuth apps require expiring user tokens Ã Application Security Client Apps â¦ +1 DEC.4 Release Repository code",
+    "keyword_hits": 2,
+    "youtube_url": null,
+    "youtube_video_id": null
+  }
+]
